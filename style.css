@@ -28,7 +28,14 @@ header {
     background-color: #eee;
 }
 
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .menu {
+    display: flex;
     list-style: none;
 }
 
@@ -51,6 +58,11 @@ header {
     padding-bottom: 60px;
 }
 
+.figures-items {
+    display: flex;
+    justify-content: space-between;
+}
+
 .figures-item {
     background-color: #eee;
     margin: 0 15px;
@@ -60,6 +72,14 @@ header {
 
 .figures-item:nth-child(even) {
     background-color: #ccc;
+}
+
+.figures-item:first-child {
+    margin-left: 0;
+}
+
+.figures-item:last-child {
+    margin-right: 0;
 }
 
 .figures-item img {
@@ -82,15 +102,21 @@ header {
 }
 
 .fsize-article_block {
+    display: flex;
     border-radius: 15px;
     background-color: #fff;
 }
 
 .fsize-article_content {
     margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .job-previews_block {
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     padding-top: 60px;
     padding-bottom: 60px;
@@ -130,11 +156,21 @@ header {
     background-color: #eee;
 }
 
+.post-cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
 .post-card {
     width: 30%;
     background-color: #fff;
     margin-bottom: 35px;
     border-radius: 15px;
+}
+
+.post-card:nth-child(3n+2) {
+    margin-left: 5%;
+    margin-right: 5%;
 }
 
 .post-card img {
@@ -174,6 +210,11 @@ footer {
     color: #fff;
 }
 
+.footer-blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
 .footer-block {
 
 }
@@ -192,6 +233,7 @@ footer {
 
 .footer-socials {
     list-style: none;
+    display: flex;
 }
 
 .footer-socials-item {
